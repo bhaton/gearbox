@@ -109,7 +109,7 @@
                 
                 <!-- Frame Foto Alat Bersih (Aspect 4/3 bg-white object-contain) -->
                 <div class="relative aspect-[4/3] bg-white border-b border-slate-200 p-4 flex items-center justify-center overflow-hidden">
-                    <img src="{{ $item->image_url }}" alt="{{ $item->name }}" class="w-full h-full object-contain">
+                    <img src="{{ $item->image_url }}" alt="{{ $item->name }}" loading="lazy" decoding="async" class="w-full h-full object-contain">
                 </div>
 
                 <!-- Equipment Details -->

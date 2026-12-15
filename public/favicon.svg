@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+    <!-- Gear Ring -->
+    <path fill="#2563EB" fill-rule="evenodd" clip-rule="evenodd" d="
+        M46 4h8l2.2 8.5a42.3 42.3 0 018.8 3.6L73 10.3l5.6 5.6-5.8 8a42.3 42.3 0 013.6 8.8L85 35v8l-8.5 2.2a42.3 42.3 0 01-3.6 8.8l5.8 8-5.6 5.6-8-5.8a42.3 42.3 0 01-8.8 3.6L54 94h-8l-2.2-8.5a42.3 42.3 0 01-8.8-3.6l-8 5.8-5.6-5.6 5.8-8a42.3 42.3 0 01-3.6-8.8L15 63v-8l8.5-2.2a42.3 42.3 0 013.6-8.8l-5.8-8 5.6-5.6 8 5.8a42.3 42.3 0 018.8-3.6L46 4zm4 18a28 28 0 100 56 28 28 0 000-56z
+    "/>
+    <!-- Aperture Blades Background -->
+    <circle cx="50" cy="50" r="26" fill="#2563EB"/>
+    <!-- Aperture Inner Ring Border -->
+    <circle cx="50" cy="50" r="26" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+    <!-- Aperture 6 Blades (Hexagonal Center Opening) -->
+    <g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round">
+        <line x1="50" y1="24" x2="38" y2="45"/>
+        <line x1="72.5" y1="37" x2="52" y2="40"/>
+        <line x1="72.5" y1="63" x2="62" y2="55"/>
+        <line x1="50" y1="76" x2="62" y2="55"/>
+        <line x1="27.5" y1="63" x2="48" y2="60"/>
+        <line x1="27.5" y1="37" x2="38" y2="45"/>
+    </g>
+</svg>

@@ -65,27 +65,6 @@
                 Daftar akun penyewa baru
             </a>
         </p>
-
-        <!-- Akun Demo & Akses Cepat -->
-        <div class="bg-slate-50 border border-slate-200 rounded-lg p-4 text-xs">
-            <div class="font-bold text-slate-900 uppercase tracking-wider text-[11px] mb-2 pb-1 border-b border-slate-200">
-                Informasi Akun Default
-            </div>
-            <div class="space-y-2 font-mono text-[11px]">
-                <div class="flex items-center justify-between">
-                    <span class="text-slate-500">Admin:</span>
-                    <span class="text-slate-900 font-bold select-all">admingearbox@gmail.com</span>
-                </div>
-                <div class="flex items-center justify-between">
-                    <span class="text-slate-500">Customer:</span>
-                    <span class="text-slate-900 font-bold select-all">sultanabdulfatah2005@gmail.com</span>
-                </div>
-                <div class="flex items-center justify-between pt-1 border-t border-slate-200/60">
-                    <span class="text-slate-500">Kata Sandi:</span>
-                    <span class="text-blue-600 font-bold select-all">12345678</span>
-                </div>
-            </div>
-        </div>
     </div>
 </div>
 @endsection

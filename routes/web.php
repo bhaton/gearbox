@@ -39,7 +39,8 @@ Route::middleware('guest')->group(function () {
 | Authenticated Common Routes
 |--------------------------------------------------------------------------
 */
-Route::post('/logout', [AuthController::class, 'logout'])->name('logout')->middleware('auth');
+Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
+Route::get('/logout', fn () => redirect()->route('home'));
 
 /*
 |--------------------------------------------------------------------------

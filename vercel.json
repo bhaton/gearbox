@@ -21,6 +21,8 @@
         "APP_NAME": "GEARBOX",
         "APP_ENV": "production",
         "APP_DEBUG": "false",
+        "APP_URL": "https://gearbox-bay-eight.vercel.app",
+        "DB_CONNECTION": "pgsql",
         "APP_CONFIG_CACHE": "/tmp/config.php",
         "APP_EVENTS_CACHE": "/tmp/events.php",
         "APP_PACKAGES_CACHE": "/tmp/packages.php",

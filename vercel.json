@@ -1,8 +1,8 @@
 {
     "version": 2,
     "framework": null,
-    "buildCommand": "",
-    "outputDirectory": "public",
+    "buildCommand": "mkdir -p dist && cp -r public/images dist/ && cp public/favicon.* public/robots.txt dist/",
+    "outputDirectory": "dist",
     "functions": {
         "api/index.php": {
             "runtime": "vercel-php@0.7.4"

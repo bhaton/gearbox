@@ -40,13 +40,14 @@ class ReportController extends Controller
         }
 
         if (!empty($search)) {
-            $query->where(function ($q) use ($search) {
-                $q->whereHas('user', function ($uq) use ($search) {
-                    $uq->where('name', 'like', "%{$search}%")
-                       ->orWhere('email', 'like', "%{$search}%");
-                })->orWhereHas('equipment', function ($eq) use ($search) {
-                    $eq->where('name', 'like', "%{$search}%")
-                       ->orWhere('brand', 'like', "%{$search}%");
+            $like = \Illuminate\Support\Facades\DB::getDriverName() === 'pgsql' ? 'ilike' : 'like';
+            $query->where(function ($q) use ($search, $like) {
+                $q->whereHas('user', function ($uq) use ($search, $like) {
+                    $uq->where('name', $like, "%{$search}%")
+                       ->orWhere('email', $like, "%{$search}%");
+                })->orWhereHas('equipment', function ($eq) use ($search, $like) {
+                    $eq->where('name', $like, "%{$search}%")
+                       ->orWhere('brand', $like, "%{$search}%");
                 });
             });
         }

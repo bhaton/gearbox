@@ -21,10 +21,11 @@ class CatalogController extends Controller
         $query = Equipment::with('category');
 
         if (!empty($search)) {
-            $query->where(function ($q) use ($search) {
-                $q->where('name', 'like', "%{$search}%")
-                  ->orWhere('brand', 'like', "%{$search}%")
-                  ->orWhere('specifications', 'like', "%{$search}%");
+            $like = \Illuminate\Support\Facades\DB::getDriverName() === 'pgsql' ? 'ilike' : 'like';
+            $query->where(function ($q) use ($search, $like) {
+                $q->where('name', $like, "%{$search}%")
+                  ->orWhere('brand', $like, "%{$search}%")
+                  ->orWhere('specifications', $like, "%{$search}%");
             });
         }
 

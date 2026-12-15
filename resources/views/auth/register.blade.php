@@ -9,7 +9,7 @@
         <!-- Header & Logo -->
         <div class="text-center">
             <a href="{{ route('home') }}" class="inline-block mb-6" title="GEARBOX - Beranda">
-                <img src="{{ asset('images/logo-light.png') }}" alt="GEARBOX - Pro Equipment Rental" class="h-16 w-auto mx-auto object-contain">
+                <img src="{{ asset('images/logo-light.png') }}?v=2" alt="GEARBOX - Pro Equipment Rental" class="h-16 w-auto mx-auto object-contain">
             </a>
             <h2 class="text-2xl font-bold text-slate-900 tracking-tight">
                 Buat Akun <span class="text-blue-600">Penyewa</span>
